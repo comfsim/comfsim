@@ -60,6 +60,7 @@ export default ({
 						config={data?.config_file}
 						onSendToSimulator={actions?.onSendToSimulator}
 					/>
+					{/*
 					<Share
 						shareState={shareState}
 						signed={signed}
@@ -67,6 +68,7 @@ export default ({
 						className={btnClass}
 						onShare={actions?.onShare}
 					/>
+					*/}
 				</ButtonGroup>
 			</div>
 		</Tabs>
