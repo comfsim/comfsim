@@ -19,6 +19,12 @@ export function Hero() {
 		>
 			<HeroArt src={hero.src} />
 			<div className="g-hero-content relative z-[1] flex max-w-[540px] flex-col">
+				<div className="text-g-ink-mute text-g-xs">
+					{"art by " }
+					<a href={hero.credit.url}>
+						{hero.credit.name}
+					</a>
+				</div>
 				<div>
 					<h1 className="mb-[18px] font-g-display text-g-hero font-bold text-g-ink">
 						{t("dash.hero_title")}
@@ -33,11 +39,13 @@ export function Hero() {
 							<Play /> {t("dash.open_simulator")}
 						</Link>
 					</Button>
+					{/*
 					<Button asChild size="lg" variant="outline">
 						<a href="https://docs.gcsim.app">
 							<BookOpen /> {t("dash.read_the_docs")}
 						</a>
 					</Button>
+					*/}
 				</div>
 			</div>
 		</section>
